@@ -1,19 +1,119 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <link rel="icon " type="image/-icon" href="/image/bootsrap-logo-shadow.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bootstrap examole</title>
-    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap School of Computing Registration</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Optional: Add some padding to the container */
+        .container {
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+    </style>
 </head>
 <body>
-    <h1 class="bg-info">Hello world this is Internet programming II</h1>
-    <div class="bg-warning">hhhhhhhhhhhhhhhhhh</div>
-    <div class="bg-success">kkkkkkkkkkkk</div>
-    <div class="text-primary"> class=" bootsrap-logo-shadow">i love technp</div>
-    <div class="w-25 p-5 bg-danger m-5"> I love you information technology</div>
-    <div class="ps-3 pt-5 m-5 bg-success"> INFORMATION TECHNOLOGY DEPARTMENT 3rd year 1st semester IP 2 lab practices</div>
-    <div class="container-md bg-success"> hello FUAD ABDUMALIK</div>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <h2 class="mb-4 text-center">School of Computing Student Registration</h2>
+            <form>
+
+                <!-- 1. Student ID (Demonstrates form-control-plaintext and readonly) -->
+                <div class="mb-3">
+                    <label for="studentId" class="form-label">Student ID (Readonly Plaintext)</label>
+                    <input type="text" readonly class="form-control-plaintext" id="studentId" value="DDU13999">
+                </div>
+
+                <!-- 2. First Name (Demonstrates form-control-lg) -->
+                <div class="mb-3">
+                    <label for="firstName" class="form-label">First Name (Large Input)</label>
+                    <input type="text" class="form-control form-control-lg" id="firstName" placeholder="FUAD">
+                </div>
+
+                <!-- 3. Middle Name (Standard form-control) -->
+                <div class="mb-3">
+                    <label for="middleName" class="form-label">Middle Name</label>
+                    <input type="text" class="form-control" id="middleName" placeholder="ABDUMALIK">
+                </div>
+
+                <!-- 4. Last Name (Demonstrates form-control-sm) -->
+                <div class="mb-3">
+                    <label for="lastName" class="form-label">Last Name (Small Input)</label>
+                    <input type="text" class="form-control form-control-sm" id="lastName" placeholder="UMER">
+                </div>
+
+                <div class="row">
+                    <!-- 5. Sex (Dropdown/Select) -->
+                    <div class="col-md-4 mb-3">
+                        <label for="sexSelect" class="form-label">Sex</label>
+                        <!-- Note: Dropdowns use form-select instead of form-control -->
+                        <select class="form-select" id="sexSelect">
+                            <option selected disabled>Choose...</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+
+                    <!-- 6. Batch (Dropdown/Select) -->
+                    <div class="col-md-4 mb-3">
+                        <label for="batchSelect" class="form-label">Batch</label>
+                        <select class="form-select" id="batchSelect">
+                            <option selected disabled>Choose...</option>
+                            <option>1st Year</option>
+                            <option>2nd Year</option>
+                            <option>3rd Year</option>
+                            <option>4th Year</option>
+                        </select>
+                    </div>
+
+                    <!-- 7. Department (Dropdown/Select) -->
+                    <div class="col-md-4 mb-3">
+                        <label for="deptSelect" class="form-label">Department</label>
+                        <select class="form-select" id="deptSelect">
+                            <option selected disabled>Choose...</option>
+                            <option>Information Technology (IT)</option>
+                            <option>Computer Science (CS)</option>
+                            <option>Software Engineering (SE)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- 8. Email (Demonstrates form-text helper block) -->
+                <div class="mb-3">
+                    <label for="emailInput" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="emailInput" placeholder="fuadabdumalik369@gmail.com">
+                    <!-- Block-level form text -->
+                    <div id="emailHelp" class="form-text">We'll use this to send official school communications.</div>
+                </div>
+                
+                <!-- 9. Favorite Color (Demonstrates type="color" and form-control-color) -->
+                <div class="mb-3">
+                    <label for="favColor" class="form-label">Favorite Color</label>
+                    <!-- form-control-color is required for consistent styling of the color picker -->
+                    <input type="color" class="form-control form-control-color" id="favColor" value="#28a745" title="Choose your favorite color">
+                    <div class="form-text">Green is my favorite color.</div>
+                </div>
+
+                <hr>
+
+                <!-- 10. Example of a Disabled Input -->
+                <div class="mb-4">
+                    <label for="disabledInput" class="form-label">Registration Status (Disabled)</label>
+                    <!-- Disabled input cannot be focused or modified -->
+                    <input type="text" class="form-control" id="disabledInput" placeholder="Awaiting Approval..." disabled>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Register Student</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
